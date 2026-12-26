@@ -1,6 +1,3 @@
-database:
-  file: data.db
-
 cache:
   region-ttl-seconds: 60
   location-ttl-seconds: 30

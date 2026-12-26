@@ -8,7 +8,7 @@ import com.agent1k.api.event.RegionMemberAddEvent;
 import com.agent1k.api.event.RegionMemberRemoveEvent;
 import com.agent1k.api.flag.RegionFlag;
 import com.agent1k.api.model.Region;
-import com.agent1k.region.data.RegionData;
+import com.agent1k.core.region.data.RegionData;
 import com.sk89q.worldguard.protection.flags.Flags;
 import org.bukkit.Bukkit;
 import org.bukkit.Location;

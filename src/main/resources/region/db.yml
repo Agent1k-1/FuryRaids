@@ -1,0 +1,11 @@
+database-type:
+  type: sqlite # выберите тип базы данных sqlite/mysql
+sqlite:
+  file: region.sqlite
+mysql:
+  host: 195.179.231.14
+  port: 3306
+  database: ""
+  username: ""
+  password: ""
+  use-ssl: false

@@ -12,13 +12,17 @@ import java.util.UUID;
 
 public interface FuryRaidsAPI {
 
-    @NotNull Optional<Region> getRegion(@NotNull String id);
+    @NotNull
+    Optional<Region> getRegion(@NotNull String id);
 
-    @NotNull Optional<Region> getRegionAt(@NotNull Location location);
+    @NotNull
+    Optional<Region> getRegionAt(@NotNull Location location);
 
-    @NotNull Collection<Region> getRegionsByOwner(@NotNull UUID owner);
+    @NotNull
+    Collection<Region> getRegionsByOwner(@NotNull UUID owner);
 
-    @NotNull Collection<Region> getAllRegions();
+    @NotNull
+    Collection<Region> getAllRegions();
 
     boolean addMember(@NotNull String regionId, @NotNull UUID member);
 

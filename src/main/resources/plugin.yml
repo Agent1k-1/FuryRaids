@@ -8,6 +8,7 @@ softdepend: [PlaceholderAPI, DecentHolograms]
 
 libraries:
   - org.xerial:sqlite-jdbc:3.44.0.0
+  - com.mysql:mysql-connector-j:8.4.0
 
 commands:
   ps:
@@ -17,16 +18,25 @@ commands:
     aliases: [customtnt, etn]
 
 permissions:
+  eregionplus.raid:
+    description: РњРµРЅСЋ РЅРѕС‡РЅРѕРіРѕ С‰РёС‚Р° Рё С‡Р°СЃРѕРІ Р·Р°С‰РёС‚С‹
+    default: true
+  eregionplus.raid.beacon:
+    description: РЈСЃС‚Р°РЅРѕРІРєР° РѕСЃР°РґРЅС‹С… РјР°СЏРєРѕРІ
+    default: true
   eregionplus.player:
     default: true
     description: Полный доступ к командам игрока
     children:
+      eregionplus.raid: true
+      eregionplus.raid.beacon: true
       eregionplus.add: true
       eregionplus.remove: true
       eregionplus.info: true
       eregionplus.flag: true
       eregionplus.view: true
       eregionplus.menu: true
+      eregionplus.tg: true
   eregionplus.add:
     default: true
     description: Доступ к /ps add
@@ -45,6 +55,9 @@ permissions:
   eregionplus.menu:
     default: true
     description: Открытие меню привата ПКМ по центральному блоку
+  eregionplus.tg:
+    default: true
+    description: Привязка Telegram и проверка уведомлений через /ps tg
   eregionplus.admin.give:
     default: op
     description: Доступ к /ps admin give

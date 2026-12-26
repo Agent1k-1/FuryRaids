@@ -1,0 +1,40 @@
+# Меню ночного щита. Все кнопки работают через акшионы.
+# Слоты считаются с нуля. Плейсхолдеры %region_...% требуют PlaceholderAPI.
+name: "&aНочной щит"
+size: 27
+open-click: []
+menu-settings:
+  info:
+    name: "&fЗапас щита"
+    material: SHIELD
+    slot: 4
+    lore:
+      - "&fЗаряд: &a%region_shield_charge%&f/&a%region_shield_capacity%"
+      - "&fНочная защита: %region_night_siege_status%"
+  charge:
+    name: "&aЗарядить щит"
+    material: DIAMOND
+    slot: 13
+    lore:
+      - "&fСтоимость и восстановление: raid/night-shield.yml"
+      - "&fЛКМ — оплатить одну зарядку"
+    left_click_action:
+      - "[charge-shield]"
+  hours:
+    name: "&eЧасы защиты"
+    material: CLOCK
+    slot: 15
+    left_click_action:
+      - "[open-protection-hours]"
+  back:
+    name: "&fМеню региона"
+    material: ARROW
+    slot: 18
+    left_click_action:
+      - "[open-region]"
+  close:
+    name: "&fЗакрыть"
+    material: SPECTRAL_ARROW
+    slot: 22
+    left_click_action:
+      - "[close]"

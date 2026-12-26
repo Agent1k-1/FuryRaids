@@ -9,11 +9,14 @@ import java.util.UUID;
 
 public interface Region {
 
-    @NotNull String getId();
+    @NotNull
+    String getId();
 
-    @NotNull UUID getOwner();
+    @NotNull
+    UUID getOwner();
 
-    @NotNull String getWorld();
+    @NotNull
+    String getWorld();
 
     int getX();
 
@@ -31,7 +34,8 @@ public interface Region {
 
     long getLastDamageTime();
 
-    @NotNull Set<UUID> getMembers();
+    @NotNull
+    Set<UUID> getMembers();
 
     boolean isMember(@NotNull UUID uuid);
 

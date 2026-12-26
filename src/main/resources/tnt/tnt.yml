@@ -11,7 +11,7 @@ types:
       - ""
       - "&8ПКМ по блоку — активация"
     material: TNT
-    radius: 30
+    radius: 60
     autofire: false
     region-damage: 8
     abilities:

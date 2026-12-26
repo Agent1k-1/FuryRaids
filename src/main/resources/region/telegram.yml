@@ -1,0 +1,100 @@
+enabled: true
+
+bot:
+  token: "8746046940:AAHQgSXOpq6p6Y2Rr91ouFcJ3_0gyTMwDwM"
+
+link:
+  code-lifetime-seconds: 180
+
+notifications:
+  # Уведомления систем рейда. Параметры события начинаются с %region_.
+  # owner/world/x_y_z и другие общие плейсхолдеры требуют PlaceholderAPI.
+  raid-alarm:
+    enabled: true
+    message:
+      - "🚨 Ваше ядро атакуют!"
+      - "Регион: %region_world% [%region_x_y_z%]"
+      - "Подготовительная защита: %region_alarm_seconds% сек."
+  raid-shield:
+    enabled: true
+    message:
+      - "🛡 Ночной щит поглощает взрывы."
+      - "Регион: %region_world% [%region_x_y_z%]"
+      - "Остаток заряда: %region_shield_charge%"
+  raid-beacon-placed:
+    enabled: true
+    message:
+      - "⚠ Возле вашего ядра установлен осадный маяк!"
+      - "Регион: %region_world% [%region_x_y_z%]"
+      - "Маяк: %region_beacon_x_y_z%"
+      - "До активации: %region_beacon_seconds% сек. Уничтожьте его."
+  raid-beacon-active:
+    enabled: true
+    message:
+      - "⚠ Осадный маяк ослабляет защиту ядра %region_x_y_z%."
+  raid-beacon-destroyed:
+    enabled: true
+    message:
+      - "✅ Осадный маяк у ядра %region_x_y_z% уничтожен."
+  raid-beacon-expired:
+    enabled: true
+    message:
+      - "Осадный маяк у ядра %region_x_y_z% прекратил работу."
+  damage:
+    enabled: true
+    cooldown-seconds: 60
+    message:
+      - "💥 Ваш регион атакуют!"
+      - "Владелец: %region_owner%"
+      - "Мир: %region_world%"
+      - "Координаты: %region_x_y_z%"
+      - "Урон ядру: %region_damage%"
+      - "Прочность: %region_durability%/%region_max_durability%"
+  destroyed:
+    enabled: true
+    message:
+      - "❌ Ядро вашего региона уничтожено!"
+      - "Владелец: %region_owner%"
+      - "Мир: %region_world%"
+      - "Координаты: %region_x_y_z%"
+      - "Регион удалён."
+  repaired:
+    enabled: false
+    message:
+      - "🔧 Ядро региона отремонтировано."
+      - "Мир: %region_world%"
+      - "Координаты: %region_x_y_z%"
+      - "Восстановлено: %region_restore%"
+      - "Прочность: %region_durability%/%region_max_durability%"
+
+messages:
+  minecraft:
+    help:
+      - "[message] &#00FF55▌ /ps tg link &f— привязать Telegram"
+      - "[message] &#00FF55▌ /ps tg unlink &f— удалить привязку"
+      - "[message] &#00FF55▌ /ps tg status &f— проверить привязку"
+    player-only: "[message] &#FF7070▌ &fЭта команда доступна только игроку."
+    disabled: "[message] &#FFD65C▌ &fУведомления Telegram отключены."
+    unavailable: "[message] &#FFD65C▌ &fБот пока недоступен. Попробуйте позже."
+    link:
+      - "[message] &#00FF55▌ &fОткройте бота &#00FF55@%region_bot%&f."
+      - "[message] &#00FF55▌ &fОтправьте ему: &#00FF55/link %region_code%"
+      - "[message] &#00FF55▌ &fИли откройте: &#00FF55%region_link%"
+      - "[message] &#00FF55▌ &fКод действует &#00FF55%region_seconds% &fсек. Никому его не передавайте."
+    linked: "[message] &#00FF55▌ &fTelegram привязан. Уведомления включены для всех ваших регионов."
+    already-linked: "[message] &#FFD65C▌ &fTelegram уже привязан. Для смены используйте &#00FF55/ps tg unlink&f."
+    unlinked: "[message] &#00FF55▌ &fПривязка Telegram удалена."
+    not-linked: "[message] &#FFD65C▌ &fTelegram не привязан. Используйте &#00FF55/ps tg link&f."
+    status-linked: "[message] &#00FF55▌ &fTelegram привязан. ID чата: &#00FF55%region_chat_id%&f."
+    busy: "[message] &#FFD65C▌ &fДождитесь завершения предыдущего действия."
+    storage-error: "[message] &#FF7070▌ &fНе удалось сохранить привязку. Попробуйте позже."
+  bot:
+    start:
+      - "Уведомления о рейдах FuryRaids."
+      - "В игре введите /ps tg link, затем отправьте сюда /link КОД."
+      - "Для удаления привязки используйте /ps tg unlink в игре."
+    linked: "✅ Аккаунт %region_player% привязан. Здесь будут уведомления обо всех его регионах."
+    already-linked: "Этот Telegram или Minecraft-аккаунт уже привязан. Сначала удалите привязку командой /ps tg unlink в игре."
+    invalid-code: "Код неверный или его время истекло. Получите новый через /ps tg link в игре."
+    busy: "Дождитесь завершения привязки."
+    storage-error: "Не удалось сохранить привязку. Получите новый код и попробуйте ещё раз."

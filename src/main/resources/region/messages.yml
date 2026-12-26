@@ -1,4 +1,72 @@
 messages:
+  night-siege-start:
+  - '[message] &aНочная защита активирована. &fДо &e%end% &fурон по ядрам снижен на &a%reduction%%&f.'
+  night-siege-end:
+  - '[message] &fОбщий период ночной защиты &eзавершён&f.'
+  dangerous-night-warning:
+  - '[message] &fЧерез &e%minutes% мин. &fначнётся &cОпасная ночь&f!'
+  dangerous-night-start:
+  - '[message] &cОпасная ночь началась! &fУрон по ядрам: &ex%multiplier%&f. За разрушенные ядра выпадают трофеи.'
+  dangerous-night-end:
+  - '[message] &fОпасная ночь &aзавершена&f.'
+  raid-owner-only:
+  - '[message] &fУправлять этой системой может только &eвладелец региона&f.'
+  raid-disabled:
+  - '[message] &fЭта система сейчас &cотключена&f.'
+  raid-invalid-hour:
+  - '[message] &fВыберите час начала защиты от &e0 &fдо &e23&f.'
+  raid-hours-cooldown:
+  - '[message] &fДо следующей смены часов защиты: &e%seconds% сек.'
+  raid-combat-locked:
+  - '[message] &fВо время атаки и подготовки осады это действие &cнедоступно&f.'
+  raid-hours-changed:
+  - '[message] &fНачало личной защиты установлено на &a%hour%&f.'
+  raid-invulnerable:
+  - '[message] &fЭтому ядру дополнительный щит не требуется.'
+  raid-shield-full:
+  - '[message] &fНочной щит уже &aполностью заряжен&f.'
+  raid-shield-resources:
+  - '[message] &fНедостаточно обычных ресурсов для &eзарядки щита&f.'
+  raid-shield-charged:
+  - '[message] &fЩит заряжен. Запас: &a%charge%&f.'
+  raid-shield-damaged:
+  - '[message] &fНочной щит поглощает взрывы. Остаток заряда: &e%charge%&f.'
+  raid-alarm-start:
+  - '[message] &cВаше ядро атакуют! &fПодготовительная защита включена на &e%seconds% сек.'
+  raid-beacon-place-denied:
+  - '[message] &fМаяк нужно поставить &eснаружи приватов &fна разрешённом для строительства месте.'
+  raid-beacon-no-target:
+  - '[message] &fРядом нет чужого ядра с активной &eночной защитой&f.'
+  raid-beacon-cooldown:
+  - '[message] &fДля этого региона уже установлен маяк или ещё действует &eперерыв между осадами&f.'
+  raid-beacon-too-late:
+  - '[message] &fНочная защита закончится раньше, чем маяк успеет активироваться.'
+  raid-beacon-placed:
+  - '[message] &aОсадный маяк установлен&f. Началась подготовка вторжения.'
+  raid-beacon-warning:
+  - '[message] &cВозле вашего ядра установлен осадный маяк! &fДо активации: &e%seconds% сек. &fУничтожьте его.'
+  raid-beacon-active:
+  - '[message] &cОсадный маяк активирован! &fНочная защита вашего ядра ослаблена.'
+  raid-beacon-destroyed:
+  - '[message] &aОсадный маяк уничтожен&f. Ночная защита восстановлена.'
+  raid-beacon-expired:
+  - '[message] &fОсадный маяк &eпрекратил работу&f.'
+  raid-beacon-defenders-only:
+  - '[message] &fЭтот маяк могут уничтожить только &eзащитники целевого региона&f.'
+  raid-status:
+  - '[message] &fОпасная ночь: %status%'
+  raid-admin-done:
+  - '[message] &aДействие выполнено&f.'
+  raid-admin-usage:
+  - '[message] &e/ps admin raid start [минуты]'
+  - '[message] &e/ps admin raid stop'
+  - '[message] &e/ps admin raid givebeacon <ник> [количество]'
+  raid-player-only:
+  - '[message] &fЭта команда доступна только игроку.'
+  raid-usage:
+  - '[message] &e/ps raid shield &f— ночной щит'
+  - '[message] &e/ps raid hours &f— часы защиты'
+  - '[message] &e/ps raid status &f— статус опасной ночи'
   core-damaged:
     - "[message] &#FF7070▌ &fЯдро потеряло &#FFD65C%damage% &fпрочности. Осталось: &#00FF55%durability%&f/&#00FF55%maximum%&f."
   core-destroyed:
@@ -54,20 +122,30 @@ messages:
 
   ps-help:
     - ""
-    - "[message] &#00FF55▌ &fКоманды &#00FF55региона"
+    - "[message] &#4BF03FF&#4CF03Cu&#4EEF39r&#4FEF36y&#50EF33R&#51EE30a&#53EE2Di&#54ED2Ad&#55ED27s &fпомощь по командам"
+    - ""
     - "[message] &#00FF55▌ /ps help &f— помощь по командам"
     - "[message] &#00FF55▌ /ps add <ник> &f— добавить участника"
     - "[message] &#00FF55▌ /ps remove <ник> &f— удалить участника"
     - "[message] &#00FF55▌ /ps flag <флаг> &f— переключить флаг"
     - "[message] &#00FF55▌ /ps info &f— информация о регионе"
     - "[message] &#00FF55▌ /ps view &f— показать границы региона"
+    - "[message] &#00FF55▌ /ps tg &f— привязка Telegram и уведомления о рейдах"
+    - "[message] &#00FF55▌ /ps raid shield &f— управление ночным щитом"
+    - "[message] &#00FF55▌ /ps raid hours &f— выбрать часы защиты региона"
+    - "[message] &#00FF55▌ /ps raid status &f— статус опасной ночи"
     - ""
   ps-admin-help:
     - ""
-    - "[message] &#00FF55▌ &fКоманды &#00FF55администратора"
+    - "[message] &#4BF03FF&#4CF03Cu&#4EEF39r&#4FEF36y&#50EF33R&#51EE30a&#53EE2Di&#54ED2Ad&#55ED27s &fадмин команды"
+    - ""
     - "[message] &#00FF55▌ /ps admin help &f— помощь администратора"
     - "[message] &#00FF55▌ /ps admin give <ник> <id> <кол-во> &f— выдать приват"
     - "[message] &#00FF55▌ /ps admin reload &f— перезагрузить настройки"
+    - "[message] &#00FF55▌ /ps admin raid status &f— статус опасной ночи"
+    - "[message] &#00FF55▌ /ps admin raid start [минуты] &f— начать опасную ночь"
+    - "[message] &#00FF55▌ /ps admin raid stop &f— остановить опасную ночь"
+    - "[message] &#00FF55▌ /ps admin raid givebeacon <ник> [кол-во] &f— выдать осадный маяк"
     - ""
 
   player-added:
@@ -112,7 +190,6 @@ messages:
     - "[message] &#00FF55▌ &fУчастники (&#00FF55%region_members%&f): &#00FF55%members%"
     - "[message] &#00FF55▌ &fФлаги региона:"
     - "[message] &#00FF55• &fВзрывы: %region_flag_explosion%"
-    - "[message] &#00FF55• &fTNT: %region_flag_tnt%"
     - "[message] &#00FF55• &fОбщий доступ: %region_flag_access%"
     - "[message] &#00FF55• &fСундуки: %region_flag_chest%"
     - "[message] &#00FF55• &fPvP: %region_flag_pvp%"
@@ -151,6 +228,9 @@ messages:
     - "[actionbar] &#FF7070▌ &fЖивотные в этом регионе защищены."
 
 placeholder:
+  raid-active: "&aактивна"
+  raid-inactive: "&eнеактивна"
+  raid-global-hours: "&eобщее расписание"
   no-members: "&fнет"
   flag-value-on: "&#00FF55включён"
   flag-value-off: "&#FF7070выключен"

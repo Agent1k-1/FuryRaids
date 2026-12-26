@@ -1,0 +1,177 @@
+# Меню выбора начала личных часов защиты.
+# Часовой пояс и длительность указаны в region/raid. Слоты считаются с нуля.
+# Изменять можно название, материал, слот и left_click_action/right_click_action.
+name: "&aЧасы защиты"
+size: 54
+open-click: []
+menu-settings:
+  info:
+    name: "&fНачало защиты: &a%region_protection_hour%"
+    material: CLOCK
+    slot: 4
+    lore:
+      - "&fВыберите час начала защиты."
+      - "&fПо умолчанию период длится 6 часов."
+      - "&fСмена доступна раз в 3 суток."
+  hour-0:
+    name: "&a00:00"
+    material: CLOCK
+    slot: 9
+    left_click_action:
+      - "[set-protection-hour] 0"
+  hour-1:
+    name: "&a01:00"
+    material: CLOCK
+    slot: 10
+    left_click_action:
+      - "[set-protection-hour] 1"
+  hour-2:
+    name: "&a02:00"
+    material: CLOCK
+    slot: 11
+    left_click_action:
+      - "[set-protection-hour] 2"
+  hour-3:
+    name: "&a03:00"
+    material: CLOCK
+    slot: 12
+    left_click_action:
+      - "[set-protection-hour] 3"
+  hour-4:
+    name: "&a04:00"
+    material: CLOCK
+    slot: 13
+    left_click_action:
+      - "[set-protection-hour] 4"
+  hour-5:
+    name: "&a05:00"
+    material: CLOCK
+    slot: 14
+    left_click_action:
+      - "[set-protection-hour] 5"
+  hour-6:
+    name: "&a06:00"
+    material: CLOCK
+    slot: 15
+    left_click_action:
+      - "[set-protection-hour] 6"
+  hour-7:
+    name: "&a07:00"
+    material: CLOCK
+    slot: 16
+    left_click_action:
+      - "[set-protection-hour] 7"
+  hour-8:
+    name: "&a08:00"
+    material: CLOCK
+    slot: 17
+    left_click_action:
+      - "[set-protection-hour] 8"
+  hour-9:
+    name: "&a09:00"
+    material: CLOCK
+    slot: 18
+    left_click_action:
+      - "[set-protection-hour] 9"
+  hour-10:
+    name: "&a10:00"
+    material: CLOCK
+    slot: 19
+    left_click_action:
+      - "[set-protection-hour] 10"
+  hour-11:
+    name: "&a11:00"
+    material: CLOCK
+    slot: 20
+    left_click_action:
+      - "[set-protection-hour] 11"
+  hour-12:
+    name: "&a12:00"
+    material: CLOCK
+    slot: 21
+    left_click_action:
+      - "[set-protection-hour] 12"
+  hour-13:
+    name: "&a13:00"
+    material: CLOCK
+    slot: 22
+    left_click_action:
+      - "[set-protection-hour] 13"
+  hour-14:
+    name: "&a14:00"
+    material: CLOCK
+    slot: 23
+    left_click_action:
+      - "[set-protection-hour] 14"
+  hour-15:
+    name: "&a15:00"
+    material: CLOCK
+    slot: 24
+    left_click_action:
+      - "[set-protection-hour] 15"
+  hour-16:
+    name: "&a16:00"
+    material: CLOCK
+    slot: 25
+    left_click_action:
+      - "[set-protection-hour] 16"
+  hour-17:
+    name: "&a17:00"
+    material: CLOCK
+    slot: 26
+    left_click_action:
+      - "[set-protection-hour] 17"
+  hour-18:
+    name: "&a18:00"
+    material: CLOCK
+    slot: 27
+    left_click_action:
+      - "[set-protection-hour] 18"
+  hour-19:
+    name: "&a19:00"
+    material: CLOCK
+    slot: 28
+    left_click_action:
+      - "[set-protection-hour] 19"
+  hour-20:
+    name: "&a20:00"
+    material: CLOCK
+    slot: 29
+    left_click_action:
+      - "[set-protection-hour] 20"
+  hour-21:
+    name: "&a21:00"
+    material: CLOCK
+    slot: 30
+    left_click_action:
+      - "[set-protection-hour] 21"
+  hour-22:
+    name: "&a22:00"
+    material: CLOCK
+    slot: 31
+    left_click_action:
+      - "[set-protection-hour] 22"
+  hour-23:
+    name: "&a23:00"
+    material: CLOCK
+    slot: 32
+    left_click_action:
+      - "[set-protection-hour] 23"
+  back:
+    name: "&fМеню региона"
+    material: ARROW
+    slot: 45
+    left_click_action:
+      - "[open-region]"
+  shield:
+    name: "&aНочной щит"
+    material: SHIELD
+    slot: 49
+    left_click_action:
+      - "[open-shield]"
+  close:
+    name: "&fЗакрыть"
+    material: SPECTRAL_ARROW
+    slot: 53
+    left_click_action:
+      - "[close]"

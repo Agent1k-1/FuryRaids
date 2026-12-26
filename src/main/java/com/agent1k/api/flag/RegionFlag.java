@@ -11,7 +11,6 @@ import java.util.Locale;
 public enum RegionFlag {
 
     EXPLOSION("explosion", false),
-    TNT("tnt", false),
     ACCESS("access", false),
     CHEST("chest", false),
     PVP("pvp", false),
